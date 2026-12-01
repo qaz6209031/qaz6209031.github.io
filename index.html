@@ -42,7 +42,7 @@
     />
     <style>
 /* Hallmark · shape: Feature Stack (draw 8ab7b9, recast: one sticky pane in Experience) · genre: editorial · theme: Editorial (deal 3/3, seed personal-software-engineer-who-1b1d·bdabd8d7·2026-11-11·r0) · redesign: full
- * hero: Stage, reversed (swapped from Poster: the hero is a turnable 3D figure, not a photograph) · nav: masthead · footer: none (by request) · imagery: 3D model 1 (the owner, made with Meshy, with a still), screenshots 2 (capture.mjs: critterformations.com, maptogpx.com), 10 thumbnails (a real terminal run of random-emoji-commit, store listings, captures and the owner’s photo of the bakery device) · signature: the owner in the first screen as a 3D model the visitor can turn
+ * hero: Stage, reversed (swapped from Poster: the hero is a turnable 3D figure, not a photograph) · nav: masthead · footer: none (by request) · imagery: 3D model 1 (the owner, made with Meshy, with a still), screenshots 2 (capture.mjs: critterformations.com, maptogpx.com), 7 thumbnails (terminal renders of random-emoji-commit and the x402 auditor, store listings, captures and the owner’s photo of the bakery device), 5 App Store icons for the Apps group · signature: the owner in the first screen as a 3D model the visitor can turn
  * axes: light/display-condensed/chromatic-green · posture: restrained · contrast: pass · fold: pass · job: hire · draw: 8ab7b9 · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: P, a portfolio argues little by nature; the page argues shipped over described by opening the work on a live capture with its daily users */
 /* Hallmark · waive 44c · the 3D figure spans y 180 to 774 and the text block with its fact row 280 to 715 at 1440, centres within 25px · the fact row under the actions belongs to the portfolio's text block */
@@ -145,6 +145,9 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
 .index__row h4 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-variation-settings: var(--wdth-display); font-size: var(--text-title); line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
 .thumb { margin: 0; aspect-ratio: 16 / 10; }
 .thumb > img { outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; filter: none; }
+/* App icons keep the iOS mask shape: the rounding is the icon's own, not a UI radius. */
+.thumb--icon { aspect-ratio: 1; width: min(62.5%, 7rem); border-radius: 22.37%; } /* 62.5% = 10/16: as tall as the 16:10 thumbnails in the same column */
+.thumb--icon > img { border-radius: inherit; }
 .index__body { grid-column: 2; display: flex; flex-direction: column; gap: var(--space-xs); }
 .index__body > p:not(.label) { max-width: 58ch; }
 .index__meta { display: flex; flex-direction: column; gap: var(--space-xs); }
@@ -372,8 +375,8 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
             <h3 id="g-apps">Apps</h3>
             <ol class="index" role="list">
                 <li class="index__row">
-                  <figure class="thumb" data-slot="replog" data-kind="product">
-                    <img src="images/thumbs/replog.webp" width="960" height="600" alt="Three Rep Log App Store screens: logging a set, a weight chart for incline bench, and best lifts per exercise" loading="lazy" />
+                  <figure class="thumb thumb--icon" data-slot="replog" data-kind="product">
+                    <img src="images/icons/replog.webp" width="256" height="256" alt="Rep Log app icon: an illustrated bodybuilder in a tank top on red and gold stripes" loading="lazy" />
                   </figure>
                   <div class="index__body">
                     <h4><a href="https://apps.apple.com/app/id6743417580" target="_blank" rel="noopener">Rep Log</a></h4>
@@ -384,8 +387,8 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
                   </div>
                 </li>
                 <li class="index__row">
-                  <figure class="thumb" data-slot="tabmates" data-kind="product">
-                    <img src="images/thumbs/tabmates.webp" width="960" height="600" alt="Three Tabmates App Store screens: groups, expenses and adding an expense" loading="lazy" />
+                  <figure class="thumb thumb--icon" data-slot="tabmates" data-kind="product">
+                    <img src="images/icons/tabmates.webp" width="256" height="256" alt="Tabmates app icon: a split circle, one half white and one half violet, with a small star" loading="lazy" />
                   </figure>
                   <div class="index__body">
                     <h4><a href="https://apps.apple.com/us/app/tabmates-group-trip-expenses/id6823494541" target="_blank" rel="noopener">Tabmates</a></h4>
@@ -396,8 +399,8 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
                   </div>
                 </li>
                 <li class="index__row">
-                  <figure class="thumb" data-slot="habit-reports" data-kind="product">
-                    <img src="images/thumbs/habit-reports.webp" width="960" height="600" alt="Three Habit Reports App Store screens with colour heatmaps of daily habits" loading="lazy" />
+                  <figure class="thumb thumb--icon" data-slot="habit-reports" data-kind="product">
+                    <img src="images/icons/habit-reports.webp" width="256" height="256" alt="Habit Reports app icon: a grid of brushed-silver and slate tiles" loading="lazy" />
                   </figure>
                   <div class="index__body">
                     <h4><a href="https://apps.apple.com/us/app/habit-reports/id6757502106" target="_blank" rel="noopener">Habit Reports</a></h4>
@@ -408,8 +411,8 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
                   </div>
                 </li>
                 <li class="index__row">
-                  <figure class="thumb" data-slot="band-faces" data-kind="product">
-                    <img src="images/thumbs/band-faces.webp" width="960" height="600" alt="Three Band Faces App Store screens showing a watch face being sent to a band" loading="lazy" />
+                  <figure class="thumb thumb--icon" data-slot="band-faces" data-kind="product">
+                    <img src="images/icons/band-faces.webp" width="256" height="256" alt="Band Faces app icon: a fitness band showing a clock with a green ring on a violet background" loading="lazy" />
                   </figure>
                   <div class="index__body">
                     <h4><a href="https://apps.apple.com/us/app/band-faces/id6826762523" target="_blank" rel="noopener">Band Faces</a></h4>
@@ -420,8 +423,8 @@ h3 a, h4 a { text-decoration-line: underline; text-decoration-thickness: 1px; }
                   </div>
                 </li>
                 <li class="index__row">
-                  <figure class="thumb" data-slot="pixel-tower-defense" data-kind="product">
-                    <img src="images/thumbs/pixel-tower-defense.webp" width="960" height="600" alt="Three Pixel Tower Defense App Store screens with a pixel princess, a tower and the hero" loading="lazy" />
+                  <figure class="thumb thumb--icon" data-slot="pixel-tower-defense" data-kind="product">
+                    <img src="images/icons/pixel-tower-defense.webp" width="256" height="256" alt="Pixel Tower Defense app icon: a pixel-art hero in glasses firing a pistol at monsters" loading="lazy" />
                   </figure>
                   <div class="index__body">
                     <h4><a href="https://apps.apple.com/us/app/pixel-tower-defense-td/id6824350567" target="_blank" rel="noopener">Pixel Tower Defense TD</a></h4>
